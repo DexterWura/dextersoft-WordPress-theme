@@ -1,0 +1,186 @@
+/**
+ * DexterSoft Premium Addons Admin Styles
+ */
+
+.dextersoft-premium-wrap {
+	margin: 20px 0;
+}
+
+.dextersoft-premium-header {
+	margin: 20px 0;
+	padding: 15px;
+	background: #fff;
+	border-left: 4px solid #2271b1;
+}
+
+.dextersoft-premium-tabs {
+	margin-top: 20px;
+}
+
+.dextersoft-premium-tabs .nav-tab-wrapper {
+	margin-bottom: 0;
+}
+
+.dextersoft-premium-tabs .tab-content {
+	display: none;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: none;
+}
+
+.dextersoft-premium-tabs .tab-content.active {
+	display: block;
+}
+
+.dextersoft-addons-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 20px;
+	margin-top: 20px;
+}
+
+.dextersoft-addon-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 20px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+	transition: box-shadow 0.2s;
+}
+
+.dextersoft-addon-card:hover {
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.addon-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 15px;
+	padding-bottom: 15px;
+	border-bottom: 1px solid #e0e0e0;
+}
+
+.addon-header h3 {
+	margin: 0;
+	font-size: 18px;
+}
+
+.addon-version,
+.addon-price {
+	font-size: 12px;
+	color: #646970;
+	background: #f0f0f1;
+	padding: 4px 8px;
+	border-radius: 3px;
+}
+
+.addon-price {
+	color: #2271b1;
+	background: #e5f5fa;
+	font-weight: 600;
+}
+
+.addon-description {
+	margin-bottom: 15px;
+	color: #646970;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.addon-status {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 15px;
+}
+
+.status-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.status-badge.licensed {
+	background: #d1e7dd;
+	color: #0f5132;
+}
+
+.status-badge.unlicensed {
+	background: #f8d7da;
+	color: #842029;
+}
+
+.status-badge.active {
+	background: #cfe2ff;
+	color: #084298;
+}
+
+.status-badge.inactive {
+	background: #f0f0f1;
+	color: #646970;
+}
+
+.addon-actions {
+	margin-top: 15px;
+}
+
+.installed-badge {
+	display: inline-block;
+	padding: 8px 15px;
+	background: #d1e7dd;
+	color: #0f5132;
+	border-radius: 3px;
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.dextersoft-licenses-section {
+	margin-top: 20px;
+}
+
+.dextersoft-licenses-section h2 {
+	margin-bottom: 10px;
+}
+
+.license-key-input {
+	font-family: monospace;
+}
+
+/* Loading states */
+.button.loading {
+	position: relative;
+	color: transparent;
+	pointer-events: none;
+}
+
+.button.loading::after {
+	content: "";
+	position: absolute;
+	width: 16px;
+	height: 16px;
+	top: 50%;
+	left: 50%;
+	margin-left: -8px;
+	margin-top: -8px;
+	border: 2px solid #fff;
+	border-top-color: transparent;
+	border-radius: 50%;
+	animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+	.dextersoft-addons-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
